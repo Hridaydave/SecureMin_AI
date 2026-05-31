@@ -1,0 +1,6 @@
+{
+  "name": "SecureMind AI",
+  "description": "An AI-powered application security platform designed to detect prompt injection, quantify threat risks, explain security breaches, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
